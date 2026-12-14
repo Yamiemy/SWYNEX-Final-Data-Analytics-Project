@@ -1,0 +1,5 @@
+Issue,Rows affected,Fix applied
+Exact duplicate records,3,Removed repeated records using drop_duplicates().
+Blank PRICEEACH values,2,"Calculated PRICEEACH = SALES / QUANTITYORDERED, rounded to 2 decimals."
+Mixed ORDERDATE formats,2,"Parsed DD/MM/YYYY, MM/DD/YYYY and YYYY-MM-DD; standardized as YYYY-MM-DD."
+Inconsistent PRODUCTLINE text,3,Removed extra spaces and standardized category capitalization.
